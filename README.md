@@ -32,6 +32,8 @@ CSS, JavaScript, GitHub Actions, Ruff.
 **Status:** Active development  
 **Source code:** Private
 
+[View project showcase and screenshots](noceil/README.md)
+
 [Development journal](https://t.me/noceil_dev)
 
 ---
