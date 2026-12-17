@@ -1,31 +1,103 @@
-# 👋 Привет!
+# Developer Portfolio
 
-Меня зовут **Ростислав Смирнов**.
+## About Me
 
-Изучаю **Python**, **C#** и **C++**, создаю собственные проекты и постепенно собираю своё портфолио.
+My name is Rostislav Smirnov.
 
-## 🚀 Проекты
+I'm an IT student and Python developer focused on
+backend development, web applications, automation
+and API integration.
 
-### Python
+## Featured Projects
 
-- 🤖 [Telegram Typo Reporter Bot](https://github.com/rostdevpy/telegram-typo-reporter-bot)
-- 🐦 [Flappy Bird (Pygame)](https://github.com/rostdevpy/flappy-bird-pygame)
-- 📋 [Task Manager (SQLite)](https://github.com/rostdevpy/python-task-manager)
+### 01 / NOCEIL
 
-### C++
+A workout tracking web application built with Django.
 
-*Проекты появятся здесь по мере обучения.*
+**Features:**
 
-### C#
+- Workout and exercise management
+- Weight, repetition and set tracking
+- Personal records and progress statistics
+- User registration and authentication
+- Email verification using secure tokens
+- SMTP email integration
+- Verification email resend with rate limiting
+- Responsive desktop and mobile interface
+- 51 passing automated tests
 
-*Проекты появятся здесь по мере обучения.*
+**Tech stack:** Python, Django, SQLite, HTML,
+CSS, JavaScript, GitHub Actions, Ruff.
 
-## 📁 Сертификаты
+**Status:** Active development  
+**Source code:** Private
 
-📜 [Сертификаты и рекомендательные письма](https://github.com/rostdevpy/portfolio/tree/main/certificates)
+[Development journal](https://t.me/noceil_dev)
 
-## 🎯 Цель
+---
 
-Получить первую стажировку или работу в сфере разработки программного обеспечения, продолжая развивать навыки в Python, C++ и смежных технологиях.
+### 02 / Telegram Typo Reporter Bot
 
-Спасибо, что заглянули в мой профиль! 👋
+A Telegram bot designed to collect reports about
+errors in educational materials.
+
+**Features:**
+
+- Interactive keyboard menus
+- Multi-step data collection
+- Google Sheets integration
+- Automatic worksheet creation
+- Local data backup
+
+**Tech stack:** Python, Telegram API,
+Google Sheets API, gspread.
+
+[View source code](https://github.com/rostdevpy/telegram-typo-reporter-bot)
+
+---
+
+### 03 / Python Task Manager
+
+A console-based task management application
+with persistent database storage.
+
+**Features:**
+
+- Task creation, editing and deletion
+- Search and filtering
+- Priorities and deadlines
+- Task completion tracking
+- Statistics
+- SQLite database
+
+**Tech stack:** Python, SQLite.
+
+[View source code](https://github.com/rostdevpy/python-task-manager)
+
+---
+
+## Development Services
+
+Areas I can work on:
+
+- Telegram bots
+- Python scripts and automation
+- API integrations
+- Small Django web applications
+- Database-driven applications
+
+## Certificates
+
+[Certificates and recommendation letters](certificates)
+
+## Development Roadmap
+
+- REST API development
+- PostgreSQL
+- Docker
+- Linux and deployment
+- Cybersecurity
+
+---
+
+[GitHub Profile](https://github.com/rostdevpy)
